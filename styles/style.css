@@ -120,7 +120,8 @@
 }
 
 @media (width >= 768px) {
-  .header {
+  .header,
+  .footer {
     --padding-body: 20px;
     --font-size-header-title: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
   }
@@ -301,4 +302,13 @@ ul.section-part__content {
   .gallery__image_type_street {
     grid-area: street;
   }
+}
+.footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer__text {
+  --text-shadow-position: 2px 2px;
 }
