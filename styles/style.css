@@ -1,7 +1,6 @@
-/* Основные стили проекта. Это стили для темы, которую вы верстаете первой. */
+/* Основные стили проекта. */
 
 .page {
-  /* сохраните в разметке и стилях класс page у тега body. Он удобен, чтобы составлять селекторы для разных цветовых тем. */
   background-color: var(--background-color, #000028);
   background-image: var(--background-image-header, url("../images/cover-image-dark.png"));
   background-position: center;
@@ -16,6 +15,7 @@
   gap: var(--gap-body, 40px);
   color: var(--color, #f1b2ce);
 }
+
 .decorated-zone {
   position: relative;
   inline-size: 100%;
@@ -30,7 +30,6 @@
   inline-size: 25px;
   aspect-ratio: 1 / 1;
   content: '';
-  --border: 1px solid var(--color-button, #ff0070);
 }
 
 .decorated-zone::before {
@@ -120,12 +119,6 @@
 }
 
 @media (width >= 768px) {
-  .header,
-  .footer {
-    --padding-body: 20px;
-    --font-size-header-title: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
-  }
-
   .header__description {
     inline-size: 50%;
     align-self: end;
@@ -164,6 +157,7 @@
     margin-block-start: 114px;
   }
 }
+
 .content {
   display: flex;
   flex-direction: column;
@@ -252,6 +246,7 @@ ul.section-part__content {
     grid-column: 1 / -1;
   }
 }
+
 .gallery,
 .gallery__images {
   display: grid;
@@ -303,12 +298,9 @@ ul.section-part__content {
     grid-area: street;
   }
 }
+
 .footer {
   display: flex;
   justify-content: center;
   align-items: center;
-}
-
-.footer__text {
-  --text-shadow-position: 2px 2px;
 }
