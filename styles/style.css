@@ -91,8 +91,21 @@
   background-color: transparent;
 }
 
-.header__theme-menu-button:disabled {
+.header__theme-menu-button_active {
   border-color: currentColor;
+  pointer-events: none;
+}
+
+.header__theme-menu-button:hover {
+  border-color: var(--color-button-hover);
+}
+
+.header__theme-menu-button:focus {
+  outline: none;
+}
+
+.header__theme-menu-button:focus-visible {
+  border-block-end-color: currentColor;
 }
 
 .header__title {

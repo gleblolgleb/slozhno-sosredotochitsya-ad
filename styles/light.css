@@ -9,6 +9,7 @@
   --color-accent: var(--light-black);
   --color-title: var(--light-pink-1);
   --color-button: var(--light-black);
+  --color-button-hover: rgb(53 52 48 / 0.4);
   --background-color: var(--white);
   --background-color-accent: var(--pink);
   --background-image-header: url("../images/cover-image-light.png");
